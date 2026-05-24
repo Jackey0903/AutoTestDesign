@@ -1,0 +1,58 @@
+{
+  "generated_at_epoch": 1779598654.021697,
+  "requirements_path": "/Users/jack/Desktop/大三下/软件测试/assignment2/sample_data/login_requirements.csv",
+  "output_dir": "/Users/jack/Desktop/大三下/软件测试/assignment2/generated_artifacts",
+  "counts": {
+    "requirements": 6,
+    "coverage_items": 65,
+    "risk_scores": 6,
+    "strategies": 6,
+    "generated_test_cases": 89,
+    "optimized_test_cases": 53,
+    "review_log_entries": 1,
+    "skills": 8,
+    "generation_time_seconds": 0.0126,
+    "harness_duration_seconds": 0.6443
+  },
+  "assignment_fr_checks": {
+    "FR 1.0 input_parsing": true,
+    "FR 1.1 requirement_structuring": true,
+    "FR 2.0 risk_prioritization": true,
+    "FR 3.0 black_box_design": true,
+    "FR 4.0 white_box_modeling": true,
+    "FR 5.0 oracle_generation": true,
+    "FR 6.0 output_export": true,
+    "FR 7.0 suite_optimization": true,
+    "Interactive review": true,
+    "Skill catalog": true
+  },
+  "skill_coverage": {
+    "artifact-export": 1,
+    "black-box-test-design": 69,
+    "oracle-generation": 89,
+    "requirement-analysis": 1,
+    "risk-prioritization": 1,
+    "suite-optimization": 1,
+    "target-harness": 1,
+    "white-box-state-modeling": 20
+  },
+  "technique_coverage": {
+    "Boundary Value Analysis": 34,
+    "Decision Table Testing": 24,
+    "Equivalence Partitioning": 11,
+    "State Transition Testing": 20
+  },
+  "pytest": {
+    "command": "python3 -m pytest -q tests/test_autotestdesign.py tests/test_target_app.py",
+    "returncode": 0,
+    "passed": true,
+    "duration_seconds": 0.5968,
+    "output_tail": "..........                                                               [100%]\n10 passed in 0.35s\n"
+  },
+  "exports": {
+    "json": "/Users/jack/Desktop/大三下/软件测试/assignment2/generated_artifacts/autotestdesign_artifacts.json",
+    "csv": "/Users/jack/Desktop/大三下/软件测试/assignment2/generated_artifacts/generated_test_cases.csv",
+    "optimized_csv": "/Users/jack/Desktop/大三下/软件测试/assignment2/generated_artifacts/optimized_test_suite.csv",
+    "xlsx": "/Users/jack/Desktop/大三下/软件测试/assignment2/generated_artifacts/autotestdesign_artifacts.xlsx"
+  }
+}

@@ -1,0 +1,8 @@
+requirement_id,module,title,raw_text,source
+LR-001,Authentication,Successful login,"When an active user submits a valid username and password, the system shall authenticate the user, create an authenticated session, and redirect the user to the dashboard.",sample target requirements
+LR-002,Authentication,Invalid credential rejection,"When a user submits an invalid username or password, the system shall reject the login request, display a clear error message, and must not create an authenticated session.",sample target requirements
+LR-003,Input Validation,Username and password format,"The login form must validate that username is 3-20 characters using only letters, digits, and underscore, and password is 8-64 characters before authentication is attempted.",sample target requirements
+LR-004,Security,Account lockout,"After 3 consecutive failed login attempts for the same username, the system shall lock the account and reject future login attempts until an administrator resets it.",sample target requirements
+LR-005,Session Management,Logout,"When an authenticated user selects logout, the system shall invalidate the current session and redirect the user to the login page.",sample target requirements
+LR-006,Session Management,Protected dashboard and timeout,"When a non-authenticated user or a user with an expired session requests the dashboard, the system shall deny access and redirect the user to the login page.",sample target requirements
+
